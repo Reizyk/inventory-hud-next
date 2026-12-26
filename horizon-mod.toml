@@ -1,0 +1,14 @@
+id = "inventory_hud_next"
+name = "Inventory HUD Next"
+version = "1.0.0"
+description = "Armor & tool durability around the hotbar, 3x9 Inventory HUD, Potions HUD, empty slots & arrow counter, settings and keybinds. Inspired by Inventory HUD+; an independent clean-room implementation for Horizon sharing no code or assets with it, and not affiliated with or endorsed by its author."
+authors = ["Reizyk"]
+license = "MIT"
+# A wasm mod: Rust in src/, built to mod.wasm by `cargo horizon-mod build --wasm` against the SDK build Cargo.toml pins, beside data/ and assets/.
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "3a6515ee167a13aa350ce5a8a4ea7a20350696e0ddeb072f83f6c6056623fc9c408a78f5a40889d182540946397520345310afff02830fad2ba50063947dea7c"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
