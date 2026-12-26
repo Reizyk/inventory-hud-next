@@ -1,0 +1,55 @@
+{
+  "inventory_hud_next.category.general": "Общие",
+  "inventory_hud_next.category.armor": "Броня и инструменты",
+  "inventory_hud_next.category.inventory": "Инвентарь (HUD)",
+  "inventory_hud_next.category.potions": "Эффекты зелий",
+
+  "inventory_hud_next.setting.enabled": "Включить HUD",
+  "inventory_hud_next.setting.hide_in_f3": "Скрывать в меню F3",
+
+  "inventory_hud_next.setting.armor_enabled": "Показывать броню и инструменты",
+  "inventory_hud_next.setting.armor_mode": "Формат прочности",
+  "inventory_hud_next.setting.armor_layout": "Позиция брони",
+  "inventory_hud_next.setting.show_empty_slots": "Счётчик пустых слотов",
+  "inventory_hud_next.setting.show_arrow_count": "Счётчик стрел для лука",
+  "inventory_hud_next.setting.show_item_count": "Кол-во предметов в руках",
+
+  "inventory_hud_next.mode.percent": "Проценты (%)",
+  "inventory_hud_next.mode.remaining": "Остаток прочности",
+  "inventory_hud_next.mode.damage": "Полученный урон",
+  "inventory_hud_next.mode.fraction": "Остаток / Макс.",
+
+  "inventory_hud_next.armor_layout.hotbar": "Вокруг хотбара (InvHUD+)",
+  "inventory_hud_next.armor_layout.bottom_right": "Снизу справа",
+  "inventory_hud_next.armor_layout.top_left": "Сверху слева",
+  "inventory_hud_next.armor_layout.top_right": "Сверху справа",
+  "inventory_hud_next.armor_layout.bottom_left": "Снизу слева",
+
+  "inventory_hud_next.setting.inv_enabled": "Показывать инвентарь (3x9)",
+  "inventory_hud_next.setting.inv_layout": "Ориентация инвентаря",
+  "inventory_hud_next.setting.inv_mini": "Мини-режим (компактный)",
+  "inventory_hud_next.setting.inv_position": "Позиция инвентаря",
+  "inventory_hud_next.setting.inv_alpha": "Прозрачность фона (%)",
+  "inventory_hud_next.setting.inv_offset_x": "Смещение по X",
+  "inventory_hud_next.setting.inv_offset_y": "Смещение по Y",
+
+  "inventory_hud_next.layout.horizontal": "Горизонтально",
+  "inventory_hud_next.layout.vertical": "Вертикально",
+
+  "inventory_hud_next.pos.bottom_left": "Снизу слева",
+  "inventory_hud_next.pos.bottom_right": "Снизу справа",
+  "inventory_hud_next.pos.top_center": "Сверху по центру",
+  "inventory_hud_next.pos.top_left": "Сверху слева",
+  "inventory_hud_next.pos.top_right": "Сверху справа",
+
+  "inventory_hud_next.setting.potions_enabled": "Показывать эффекты зелий",
+  "inventory_hud_next.setting.potions_layout": "Ориентация эффектов",
+  "inventory_hud_next.setting.potions_position": "Позиция эффектов",
+  "inventory_hud_next.setting.potions_names": "Показывать названия",
+  "inventory_hud_next.setting.potions_alpha": "Прозрачность фона (%)",
+
+  "inventory_hud_next.key.category": "Inventory HUD Next",
+  "inventory_hud_next.key.toggle_inventory": "Показать/скрыть инвентарь",
+  "inventory_hud_next.key.toggle_armor": "Показать/скрыть броню",
+  "inventory_hud_next.key.toggle_potions": "Показать/скрыть эффекты"
+}

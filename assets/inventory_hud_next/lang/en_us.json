@@ -1,0 +1,55 @@
+{
+  "inventory_hud_next.category.general": "General",
+  "inventory_hud_next.category.armor": "Armor & Tools HUD",
+  "inventory_hud_next.category.inventory": "Inventory HUD",
+  "inventory_hud_next.category.potions": "Potions HUD",
+
+  "inventory_hud_next.setting.enabled": "Enable HUD",
+  "inventory_hud_next.setting.hide_in_f3": "Hide on F3 Debug Screen",
+
+  "inventory_hud_next.setting.armor_enabled": "Show Armor & Tools HUD",
+  "inventory_hud_next.setting.armor_mode": "Durability Format",
+  "inventory_hud_next.setting.armor_layout": "Armor HUD Position",
+  "inventory_hud_next.setting.show_empty_slots": "Show Empty Slots Counter",
+  "inventory_hud_next.setting.show_arrow_count": "Show Arrow Count for Bows",
+  "inventory_hud_next.setting.show_item_count": "Show Held Item Total Count",
+
+  "inventory_hud_next.mode.percent": "Percentage (%)",
+  "inventory_hud_next.mode.remaining": "Durability Left",
+  "inventory_hud_next.mode.damage": "Damage Taken",
+  "inventory_hud_next.mode.fraction": "Left / Max",
+
+  "inventory_hud_next.armor_layout.hotbar": "Around Hotbar (InvHUD+)",
+  "inventory_hud_next.armor_layout.bottom_right": "Bottom-Right",
+  "inventory_hud_next.armor_layout.top_left": "Top-Left",
+  "inventory_hud_next.armor_layout.top_right": "Top-Right",
+  "inventory_hud_next.armor_layout.bottom_left": "Bottom-Left",
+
+  "inventory_hud_next.setting.inv_enabled": "Show Inventory HUD (3x9)",
+  "inventory_hud_next.setting.inv_layout": "Inventory Layout",
+  "inventory_hud_next.setting.inv_mini": "Mini Mode (Compact)",
+  "inventory_hud_next.setting.inv_position": "Inventory Position",
+  "inventory_hud_next.setting.inv_alpha": "Background Opacity (%)",
+  "inventory_hud_next.setting.inv_offset_x": "Horizontal Offset",
+  "inventory_hud_next.setting.inv_offset_y": "Vertical Offset",
+
+  "inventory_hud_next.layout.horizontal": "Horizontal",
+  "inventory_hud_next.layout.vertical": "Vertical",
+
+  "inventory_hud_next.pos.bottom_left": "Bottom-Left",
+  "inventory_hud_next.pos.bottom_right": "Bottom-Right",
+  "inventory_hud_next.pos.top_center": "Top-Center",
+  "inventory_hud_next.pos.top_left": "Top-Left",
+  "inventory_hud_next.pos.top_right": "Top-Right",
+
+  "inventory_hud_next.setting.potions_enabled": "Show Potions HUD",
+  "inventory_hud_next.setting.potions_layout": "Potions Layout",
+  "inventory_hud_next.setting.potions_position": "Potions Position",
+  "inventory_hud_next.setting.potions_names": "Show Effect Names",
+  "inventory_hud_next.setting.potions_alpha": "Background Opacity (%)",
+
+  "inventory_hud_next.key.category": "Inventory HUD Next",
+  "inventory_hud_next.key.toggle_inventory": "Toggle Inventory HUD",
+  "inventory_hud_next.key.toggle_armor": "Toggle Armor HUD",
+  "inventory_hud_next.key.toggle_potions": "Toggle Potions HUD"
+}
