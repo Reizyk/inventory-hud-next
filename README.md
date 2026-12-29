@@ -1,6 +1,6 @@
 # Inventory HUD Next
 
-WebAssembly HUD mod for Minecraft Horizon (`0342a42` / Minecraft `26.4.1`).
+WebAssembly HUD mod for Minecraft Horizon (`fbf1ec3` / Minecraft `26.4.1`).
 
 ## Features
 - **Armor & Equipment HUD**: shows durability of armor and held items around the hotbar or in screen corners (percent, remaining durability, damage taken, or fraction), plus empty inventory slots counter, bow/crossbow arrow counter, and held item total count.
